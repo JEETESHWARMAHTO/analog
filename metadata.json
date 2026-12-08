@@ -1,0 +1,6 @@
+{
+  "name": "Ring Counter — Digital & Analog Electronics Presentation",
+  "description": "Interactive 10-slide engineering presentation on Ring Counters in Digital & Analog Electronics, featuring live flip-flop circuit simulation, timing waveforms, truth tables, and viva preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
